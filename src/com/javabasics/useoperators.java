@@ -1,6 +1,6 @@
 package com.javabasics;
 
-public class useoperators {
+public class Useoperators {
 
 	public static void main(String[] args) {
 		
